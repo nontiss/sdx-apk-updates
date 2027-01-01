@@ -1,11 +1,11 @@
 {
- "ok": true,
- "configured": true,
- "package": "com.sdx.owner",
- "latestVersionCode": 117,
- "latestVersionName": "1.3.104-owner117",
- "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner117/sDx-Owner-vc117-1.3.104-owner117.apk",
- "sha256": "d23bb826ef3e60a5094bedbb418725289fea46caa097e8423f6f8a4c93eeba68",
- "sizeBytes": 2020853,
- "detail": "Channel update KHUSUS owner com.sdx.owner. vc117 = panel dipadatin dari vc116 sesuai screenshot HP owner: Pembaruan satu baris, target tanpa label panjang, Cari+Muat sebaris, baris user ringkas (meta satu baris + chip Pilih), mode fokus satu user juga menyembunyikan kartu Pembaruan sehingga hanya user terpilih yang terlihat; semua endpoint/semantik server tidak berubah (blokir/level/kredit AI/saldo/bebas iklan, kotak saran 3 hari tetap). HP proof pending owner."
+  "ok": true,
+  "configured": true,
+  "package": "com.sdx.owner",
+  "latestVersionCode": 118,
+  "latestVersionName": "1.3.104-owner118",
+  "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner118/sDx-Owner-vc118-1.3.104-owner118.apk",
+  "sha256": "d2d9dc5f58cd33faa227fdafba57df01bbac115148a1a8cda41fa94b34d7870a",
+  "sizeBytes": 2211372,
+  "detail": "Channel update KHUSUS owner com.sdx.owner. vc118 = desain v2 owner: tema terang, tab Players/Inbox/Update, ikon launcher logo S baru (rounded untuk ikon biasa, bulat untuk roundIcon, semua density mipmap, tanpa background abu lembar pratinjau); ketuk user fokus satu orang; semua endpoint/semantik server tidak berubah (blokir/buka blokir, level, kredit AI, saldo $, bebas iklan, kotak saran/bug 3 hari terpisah). HP proof pending owner."
 }
