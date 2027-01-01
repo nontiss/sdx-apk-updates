@@ -2,10 +2,10 @@
  "ok": true,
  "configured": true,
  "package": "com.sdx.owner",
- "latestVersionCode": 113,
- "latestVersionName": "1.3.104-owner113",
- "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner113/sDx-Owner-vc113-1.3.104-owner113.apk",
- "sha256": "5bc865461ed2e3b911f8f6cda92b5e7012f528f32c82809a4edec143ea952845",
- "sizeBytes": 2009084,
- "detail": "Channel update KHUSUS owner com.sdx.owner. vc113 = fix tap user di HP: baris user + teksnya + tombol Pilih user ini memanggil selectUser yang sama (target terisi, baris menyorot, status Terpilih di atas daftar, scroll ke target). Channel publik com.sdx.game terpisah di /app/latest worker, tidak berubah."
+ "latestVersionCode": 114,
+ "latestVersionName": "1.3.104-owner114",
+ "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner114/sDx-Owner-vc114-1.3.104-owner114.apk",
+ "sha256": "aa020ea447359eaf9cbc508fe9a2dd2ce01becdac2f1770fd62597491de028f7",
+ "sizeBytes": 2019126,
+ "detail": "Channel update KHUSUS owner com.sdx.owner. vc114 = panel detail saat user diketuk: status blokir + Buka Blokir/Blokir (/owner/block|unblock), level sekarang + Terapkan/+1 Level (set-level), tambah kredit AI (add-credit), feedback user ini 3 hari; plus kotak terpisah Saran Fitur/Laporan Bug/Lainnya dari /owner/overview yang hanya menampilkan pesan 3 hari terakhir (lebih tua otomatis hilang). Kontrol lama (adjust-credit/add-balance/set-adfree) tetap. Channel publik com.sdx.game terpisah di /app/latest worker, tidak berubah."
 }
