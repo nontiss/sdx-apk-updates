@@ -2,10 +2,10 @@
  "ok": true,
  "configured": true,
  "package": "com.sdx.owner",
- "latestVersionCode": 115,
- "latestVersionName": "1.3.104-owner115",
- "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner115/sDx-Owner-vc115-1.3.104-owner115.apk",
- "sha256": "176c0715a2b0ec86f32af187592144336c8af0640d0182be93dd97eec03e5f20",
- "sizeBytes": 2020094,
- "detail": "Channel update KHUSUS owner com.sdx.owner. vc115 = mode fokus satu user: ketuk user -> daftar user disembunyikan, panel Detail User Terpilih fokus menampilkan blokir/level/kredit/saldo/bebas iklan terkumpul untuk user itu, tombol Ganti User / Kembali ke Daftar mengembalikan daftar; Kotak Saran/Bug/Lainnya 3 hari tetap terpisah di bawahnya. Tanpa ubah semantik server. HP proof pending owner."
+ "latestVersionCode": 116,
+ "latestVersionName": "1.3.104-owner116",
+ "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner116/sDx-Owner-vc116-1.3.104-owner116.apk",
+ "sha256": "2ab846b0bd1187b3aa66e70cf793da12066f01e831714c32b97bea0fb9babe18",
+ "sizeBytes": 2020629,
+ "detail": "Channel update KHUSUS owner com.sdx.owner. vc116 = tampilan panel dirapikan dari source vc115 hasil edit owner sendiri (header Atur User + tombol Keluar di kanan, tombol berpasangan sama lebar, kartu rapat, field/tombol 48dp, banner status bisa diketuk tutup, kartu fokus tanpa bingkai ganda); endpoint/semantik server tidak berubah, semua kemampuan vc115 (fokus satu user, blokir/level/kredit/saldo/bebas iklan, kotak saran 3 hari) tetap. HP proof pending owner."
 }
