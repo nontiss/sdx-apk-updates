@@ -2,10 +2,10 @@
  "ok": true,
  "configured": true,
  "package": "com.sdx.owner",
- "latestVersionCode": 121,
- "latestVersionName": "1.3.104-owner121",
- "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner121/sDx-Owner-vc121-1.3.104-owner121.apk",
- "sha256": "4ba9d3885c893353a99040ef5da5ffc44e1a1303d035e6599dbbb71756ea55d3",
- "sizeBytes": 2186877,
- "detail": "Channel update KHUSUS owner com.sdx.owner. vc121 = tab Tag baru: Pencatatan Tag kategori terpisah Tag Publik (6 preset gratis) / Tag Kustom buatan user (bukan owner) / Tag Private Owner (14 tag owner). Setiap tag kustom baru tercatat otomatis dan key-nya hanya tampil di APK owner yang login sebagai owner; key lama hash-only tidak bisa ditampilkan lagi. Pencatatan key baru aktif setelah deploy server pencatatan 2 Jan pagi. Panel lama utuh: fokus satu user, blokir/level/kredit AI/saldo/bebas iklan, kotak pesan 3 hari. HP proof pending owner."
+ "latestVersionCode": 122,
+ "latestVersionName": "1.3.104-owner122",
+ "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner122/sDx-Owner-vc122-1.3.104-owner122.apk",
+ "sha256": "2a6af7a8903e2ced8c55578c0fc20f4e6085853022c0a664235bd0136e01ca92",
+ "sizeBytes": 2227597,
+ "detail": "Channel update KHUSUS owner com.sdx.owner. vc122 = bagian Tag Owner BARU terpisah di halaman Tag APK owner ini saja: tag owner elang sebagai WebP transparan 400x320 ukuran NTL 441 (latar hitam dibuang jadi transparan; tali tag digambar mekanisme tali di game, bukan garis di gambar), key-nya tampil kelihatan di entri itu dan ketuk kartu menyalin key. Pencatatan server tetap 3 kategori terpisah Tag Publik / Tag Kustom user / Tag Private Owner (14 id lama), key tercatat baru aktif setelah deploy server pencatatan 2 Jan pagi. Tag owner selalu privat, tidak pernah masuk APK publik. Panel lama vc121 utuh: fokus satu user, blokir/level/kredit AI/saldo/bebas iklan, kotak pesan 3 hari. HP proof pending owner."
 }
