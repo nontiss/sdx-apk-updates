@@ -2,10 +2,10 @@
  "ok": true,
  "configured": true,
  "package": "com.sdx.owner",
- "latestVersionCode": 119,
- "latestVersionName": "1.3.104-owner119",
- "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner119/sDx-Owner-vc119-1.3.104-owner119.apk",
- "sha256": "461d713b33ba4a478be21ecd46557842b0059a3f7bcb9cc74d627c84d6f7a64d",
- "sizeBytes": 2184380,
- "detail": "Channel update KHUSUS owner com.sdx.owner. vc119 = desain 3D owner: tema gelap efek timbul (slab bertingkat) pada kartu/tombol/baris user, tile statistik user terpilih, kartu pesan Inbox, label Bahasa Indonesia; ketuk user fokus satu orang; semua endpoint/semantik server tidak berubah (blokir/buka blokir, level, kredit AI, saldo $, bebas iklan, kotak saran/bug 3 hari terpisah). Ikon launcher logo S tetap vc118. HP proof pending owner."
+ "latestVersionCode": 120,
+ "latestVersionName": "1.3.104-owner120",
+ "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner120/sDx-Owner-vc120-1.3.104-owner120.apk",
+ "sha256": "f996f1548d08b7fff47cf1dbe9d6862be5d6be80f96f92f018b8908367a7ed81",
+ "sizeBytes": 2184145,
+ "detail": "Channel update KHUSUS owner com.sdx.owner. vc120 = layar login bersih: tulisan bawah panel owner_only dan subtitle 'Login owner — pengaturan owner saja.' dihapus sesuai permintaan owner; judul sDx Owner, label Email/Kata Sandi, tombol Login Owner tetap. Panel 3D vc119 tidak berubah (ketuk user fokus satu orang); semua endpoint/semantik server tidak berubah (blokir/buka blokir, level, kredit AI, saldo $, bebas iklan, kotak saran/bug 3 hari terpisah). Ikon launcher logo S tetap vc118. HP proof pending owner."
 }
