@@ -2,10 +2,10 @@
  "ok": true,
  "configured": true,
  "package": "com.sdx.owner",
- "latestVersionCode": 114,
- "latestVersionName": "1.3.104-owner114",
- "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner114/sDx-Owner-vc114-1.3.104-owner114.apk",
- "sha256": "aa020ea447359eaf9cbc508fe9a2dd2ce01becdac2f1770fd62597491de028f7",
- "sizeBytes": 2019126,
- "detail": "Channel update KHUSUS owner com.sdx.owner. vc114 = panel detail saat user diketuk: status blokir + Buka Blokir/Blokir (/owner/block|unblock), level sekarang + Terapkan/+1 Level (set-level), tambah kredit AI (add-credit), feedback user ini 3 hari; plus kotak terpisah Saran Fitur/Laporan Bug/Lainnya dari /owner/overview yang hanya menampilkan pesan 3 hari terakhir (lebih tua otomatis hilang). Kontrol lama (adjust-credit/add-balance/set-adfree) tetap. Channel publik com.sdx.game terpisah di /app/latest worker, tidak berubah."
+ "latestVersionCode": 115,
+ "latestVersionName": "1.3.104-owner115",
+ "apkUrl": "https://github.com/nontiss/sdx-apk-updates/releases/download/sdx-v1.3.104-owner115/sDx-Owner-vc115-1.3.104-owner115.apk",
+ "sha256": "176c0715a2b0ec86f32af187592144336c8af0640d0182be93dd97eec03e5f20",
+ "sizeBytes": 2020094,
+ "detail": "Channel update KHUSUS owner com.sdx.owner. vc115 = mode fokus satu user: ketuk user -> daftar user disembunyikan, panel Detail User Terpilih fokus menampilkan blokir/level/kredit/saldo/bebas iklan terkumpul untuk user itu, tombol Ganti User / Kembali ke Daftar mengembalikan daftar; Kotak Saran/Bug/Lainnya 3 hari tetap terpisah di bawahnya. Tanpa ubah semantik server. HP proof pending owner."
 }
